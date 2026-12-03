@@ -4,7 +4,7 @@ Investment professional in private wealth management, building the tools a portf
 engineer uses: risk models, return forecasting, portfolio construction and attribution.
 MA in Economics (Financial Econometrics), Carleton University · CFA Level II candidate.
 
-## 🔧 Featured: [Portfolio Engine](https://github.com/Calibsande/portfolio-engine)
+## Featured: [Portfolio Engine](https://github.com/Calibsande/portfolio-engine)
 An end-to-end equity portfolio research pipeline on 55 US large caps (public data, 2012–2026).
 
 | Step | What it does |
@@ -15,14 +15,14 @@ An end-to-end equity portfolio research pipeline on 55 US large caps (public dat
 
 **What I care about:** no look-ahead, held-out testing, and knowing *where* the return came from.
 
-## 📈 Other projects
+## Other projects
 - **ML trade execution:** an end-to-end execution model with transaction-cost analysis
 - **ML diagnosis framework:** a toolkit for debugging models on financial data
 
-## 🧰 Tools
+## Tools
 Python · pandas · NumPy · SciPy · scikit-learn · Jupyter · Git
 
-## 📚 Currently
+## Currently
 CFA Level II · paper-trading the Step 3 portfolio · building Step 4 (quarterly data, earnings revisions, factor risk model)
 
 *All projects are research prototypes on public historical data, not investment advice.*
